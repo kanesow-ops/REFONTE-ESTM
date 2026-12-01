@@ -1,0 +1,6 @@
+{
+  "name": "ESTM Dakar — École Supérieure de Technologie et de Management",
+  "description": "Site institutionnel de l'ESTM Dakar : formations Licence et Master accréditées ANAQ-Sup et CAMES en ingénierie, numérique, énergies renouvelables et management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
